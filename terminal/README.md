@@ -203,6 +203,7 @@
 ## 文件大小
 
 - better `du`
+  - [dua](https://github.com/byron/dua-cli): 扫描速度最快，rust 实现
   - [dust](https://github.com/bootandy/dust): rust 实现
   - [ncdu](https://dev.yorhel.nl/ncdu): 递归扫描整个文件夹空间占用，交互式。zig 实现
   - [dutree](https://github.com/nachoparker/dutree): du 的树形结构展示版本。rust 实现

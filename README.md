@@ -157,6 +157,7 @@ Read the [NOTICE][] file distributed with this work for additional information r
 - [服务 (Service)](#服务-service)
     - [在线工具箱 (Online Toolbox)](#在线工具箱-online-toolbox)
     - [自部署的服务 (Self-Host Service)](#自部署的服务-self-host-service)
+    - [远程控制](#远程控制)
     - [定时任务](#定时任务)
     - [WAF](#waf)
     - [短链接](#短链接)
@@ -1128,10 +1129,15 @@ IDS（Intrusion Detection System，入侵检测系统）和 IPS（Intrusion Prev
 ### 自部署的服务 (Self-Host Service)
 
 - https://github.com/awesome-selfhosted/awesome-selfhosted
-- [rustdesk](https://github.com/rustdesk/rustdesk): 开源的远程控制软件 (VNC)。支持手机控制电脑，电脑控制手机。支持全平台、多语言。国产软件。
-  - [rustdesk-server](https://github.com/rustdesk/rustdesk-server): 自建中继服务器
 - [webhook](https://github.com/adnanh/webhook): a lightweight incoming webhook server to run shell commands
 - [enclosed](https://github.com/CorentinTh/enclosed): 阅后即焚服务
+
+
+### 远程控制
+
+- [rustdesk](https://github.com/rustdesk/rustdesk): 开源的远程控制软件 (VNC)。支持手机控制电脑，电脑控制手机。支持全平台、多语言。国产软件。
+  - [rustdesk-server](https://github.com/rustdesk/rustdesk-server): 自建中继服务器
+- [crossdesk](https://github.com/kunkundi/crossdesk): 支持 Web 端访问的远程桌面软件。支持 Windows、macOS 与 Linux，手机和浏览器也能连接。
 
 ### 定时任务
 
