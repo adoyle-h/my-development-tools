@@ -380,6 +380,7 @@ Read the [NOTICE][] file distributed with this work for additional information r
   - [ledger](https://github.com/ledger/ledger): 备选方案
 - [fava](https://github.com/beancount/fava): beancount 的 Web 界面
 - [double-entry-generator](https://github.com/deb-sig/double-entry-generator): 根据支付宝、微信的账单生成 beancount 代码
+- [form709-estate-gift-dsue-cli](https://github.com/hanzili/form709-estate-gift-dsue-cli): 零依赖离线 Node.js 命令行工具，用于 2026 美国 Form 709 赠与税、P.L. 119-21 $15M/$30M 免税额与 DSUE 可携带性、IRC §1014/§1015 税基对比及 NY 105% 遗产税悬崖测算（MIT）
 
 ## 计算器
 
