@@ -31,6 +31,7 @@
 - [sysinternals](https://learn.microsoft.com/en-us/sysinternals/): Windows 系统工具。ProcDump, Process Monitor 很有用。
 - [ImageGlass](https://imageglass.org/): 开源的图片浏览器。如果用 Microsoft Store 安装，选免费试用版，功能没限制的。
 - [DeskFrame](https://github.com/PinchToDebug/DeskFrame): 桌面图标整理
+- [Lidless](https://github.com/Yang-YTY123/screen-off-keep-awake): 真正关闭笔记本内屏（背光断电，而不是把亮度调到 0），电脑仍全速运行，跑长任务不中断；按任意键点亮且不锁屏。开源的。
 
 ## 监控
 
