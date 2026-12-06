@@ -150,5 +150,7 @@
 
 - [Waydroid](https://github.com/waydroid/waydroid): a container-based approach to boot a full Android system on a regular GNU/Linux system.
 - [Timeshift](https://github.com/linuxmint/timeshift): System restore tool for Linux. Creates filesystem snapshots using rsync+hardlinks, or BTRFS snapshots.
+- [GenOffice](https://github.com/genspark-ai/genoffice): open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so agent can edit real .docx/.xlsx/.pptx files locally. Support MacOS, Windows & Linux.
 - [Only Office](https://www.onlyoffice.com/): Windows Office Alternatives
   - [Libre Office](https://www.libreoffice.org/): 备用方案
+- [bramble-office](https://github.com/bramble-apps/bramble-office): Free apps that open, edit and save Apple Keynote, Numbers and Pages files (and PowerPoint, Excel, Word) on Linux, Windows and macOS

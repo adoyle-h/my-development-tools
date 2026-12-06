@@ -19,6 +19,10 @@
 - [flox](https://github.com/flox/flox): 开发环境依赖管理器。基于 nix 封装的 CLI 程序，不用学习 nix 语法，只写 toml 配置来管理开发环境的依赖。`flox containerize` 还可以导出开发环境成 Dockerfile。
 - [alejandra](https://github.com/kamadorueda/alejandra): Nix Code Formatter
 
+## 测试
+
+- [nix-unit](https://github.com/nix-community/nix-unit): 单元测试
+
 ## 配置
 
 - [the-nix-way/dev-templates](https://github.com/the-nix-way/dev-templates): Dev environments for numerous languages based on Nix flakes

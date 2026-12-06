@@ -157,6 +157,7 @@ Read the [NOTICE][] file distributed with this work for additional information r
 - [服务 (Service)](#服务-service)
     - [在线工具箱 (Online Toolbox)](#在线工具箱-online-toolbox)
     - [自部署的服务 (Self-Host Service)](#自部署的服务-self-host-service)
+    - [引导页 Landing Page](#引导页-landing-page)
     - [远程控制](#远程控制)
     - [定时任务](#定时任务)
     - [WAF](#waf)
@@ -227,6 +228,7 @@ Read the [NOTICE][] file distributed with this work for additional information r
 - [漫画](#漫画)
 - [视频/音频](#视频音频)
     - [视频处理](#视频处理)
+    - [视频生成](#视频生成)
     - [IPTV](#iptv)
     - [音乐](#音乐)
 - [知识图谱](#知识图谱)
@@ -255,8 +257,6 @@ Read the [NOTICE][] file distributed with this work for additional information r
   - [Listen 1](https://github.com/listen1/listen1_chrome_extension)
   - [ieaseMusic](https://github.com/trazyn/ieaseMusic)
 - [Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved): 强大的哔哩哔哩油猴脚本
-- [insect](https://github.com/sharkdp/insect): 很不错的计算器，单位换算很方便。提供网页在线服务，也提供终端程序。开源。跨平台。
-- [asdf](https://github.com/asdf-vm/asdf): 通用的程序版本管理工具。类似 gvm、nvm、rbenv，不过每种语言管理器作为 asdf plugin 使用。
 - [7zip](https://www.7-zip.org/): 免费开源的压缩软件。支持多种压缩算法、多种压缩等级、加密、分片。支持命令行和桌面端。
 - [OSX-KVM](https://github.com/kholia/OSX-KVM): 在 KVM 里运行 MacOS
 - [Docker-OSX](https://github.com/sickcodes/Docker-OSX): 在 Docker 里运行 MacOS
@@ -264,9 +264,6 @@ Read the [NOTICE][] file distributed with this work for additional information r
 - [upx](https://github.com/upx/upx): 压缩可执行文件
 - [wakeonlan](https://github.com/jpoliv/wakeonlan): 网络唤醒工具
 - [plasmo](https://github.com/PlasmoHQ/plasmo): 浏览器插件开发框架
-- [homepage](https://github.com/gethomepage/homepage): 用 YAML 配置的导航首页。简单好用。
-- [glance](https://github.com/glanceapp/glance): 用 YAML 配置的导航页。支持 RSS 展示，这个功能很棒。不支持热更新。插件略少。
-- https://freedium.cfd/ : 阅读 Medium 的付费文章
 - [pdfgear](https://www.pdfgear.com/): 阅读、编辑、转换、合并和跨设备签署 PDF 文件，完全免费无需注册。
 
 ### 邮箱
@@ -1132,6 +1129,10 @@ IDS（Intrusion Detection System，入侵检测系统）和 IPS（Intrusion Prev
 - [webhook](https://github.com/adnanh/webhook): a lightweight incoming webhook server to run shell commands
 - [enclosed](https://github.com/CorentinTh/enclosed): 阅后即焚服务
 
+### 引导页 Landing Page
+
+- [homepage](https://github.com/gethomepage/homepage): 用 YAML 配置的导航首页。简单好用。
+- [glance](https://github.com/glanceapp/glance): 用 YAML 配置的导航页。支持 RSS 展示，这个功能很棒。不支持热更新。插件略少。
 
 ### 远程控制
 
@@ -1687,6 +1688,12 @@ IDS（Intrusion Detection System，入侵检测系统）和 IPS（Intrusion Prev
 
 - [Remotion](https://github.com/JonnyBurger/remotion): 用 React 制作视频
 - [concat](https://github.com/jub0t/concat): 开源、跨平台的视频剪辑工具
+
+### 视频生成
+
+- [OpenMontage](https://github.com/calesthio/OpenMontage): The first open-source, agentic video production system.
+- [OpenMotion](https://github.com/nexu-io/openmotion): The open-source Claude Motion & CapCut alternative
+- [hyperframes](https://github.com/heygen-com/hyperframes): 基于 HTML 技术制作视频，也可以制作幻灯片
 
 ### IPTV
 

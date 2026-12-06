@@ -17,6 +17,7 @@
 - [数字人](#数字人)
 - [可视化](#可视化)
 - [AI Agent](#ai-agent)
+    - [Agent 相关](#agent-相关)
 - [Agent harness](#agent-harness)
 - [Agent 编排](#agent-编排)
 - [MCP 客户端](#mcp-客户端)
@@ -25,7 +26,6 @@
 - [图片生成](#图片生成)
     - [Stable Diffusion](#stable-diffusion)
     - [Stable Diffusion Prompt](#stable-diffusion-prompt)
-- [视频生成](#视频生成)
 - [LLM 引擎](#llm-引擎)
 - [Prompt 工程](#prompt-工程)
     - [Prompt 优化工具](#prompt-优化工具)
@@ -119,6 +119,10 @@ text-to-image 社区
 - [crush](https://github.com/charmbracelet/crush): 运行在终端的 agent
 - [open-webui](https://github.com/open-webui/open-webui): User-friendly WebUI for LLMs。支持连接 OpenAI、Ollama。支持 RAG 和文档上传。
 
+### Agent 相关
+
+- [TokenTracker](https://github.com/xiufengsun/TokenTracker): Local-first AI token usage & cost tracker
+
 ## Agent harness
 
 - [rtk](https://github.com/rtk-ai/rtk): 缩短命令行返回结果，从而减少 token 消耗
@@ -127,6 +131,7 @@ text-to-image 社区
 - [headroom](https://github.com/headroomlabs-ai/headroom): Compress tool outputs, logs, files, and RAG chunks before they reach the LLM.
 - [lean-ctx](https://github.com/yvgude/lean-ctx): Control what your AI can see. Open-source Engine for context selection, supported controls, and evidence.
 - [browser-use](https://github.com/browser-use/browser-use): 让 Agent 操作浏览器
+- [cua](https://github.com/trycua/cua): Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
 - [codegraph](https://github.com/colbymchenry/codegraph): for coding
 
 ## Agent 编排
@@ -178,11 +183,6 @@ text-to-image 社区
 - https://prompthero.com/stable-diffusion-prompts
 - https://openart.ai/discovery : prompt 社区
 - [Dalabad/stable-diffusion-prompt-templates](https://github.com/Dalabad/stable-diffusion-prompt-templates)
-
-## 视频生成
-
-- [OpenMontage](https://github.com/calesthio/OpenMontage)
-- [hyperframes](https://github.com/heygen-com/hyperframes): 基于 HTML 技术制作视频，也可以制作幻灯片
 
 ## LLM 引擎
 
